@@ -1,31 +1,31 @@
 [
     {
-        "match": "**India Vs Newzealand - 2nd TEST (HIN - HD)",
-        "streamUrl": "https://ci365.pages.dev/HIND2",
+        "match": "Live Event (Fancode - All Devices)",
+        "streamUrl": "https://insider365.pages.dev/WBBL",
         "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Referer": "https://ci365.pages.dev/"
+            "Referer": "https://insider365.pages.dev/"
         }
     },
     {
-        "match": "**India Vs Newzealand - 2nd TEST (ENG - HD)",
-        "streamUrl": "https://ci365.pages.dev/ENG2",
+        "match": "Live Event (Willow - All Quality)",
+        "streamUrl": "https://insider365.pages.dev/WBBL2",
         "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Referer": "https://ci365.pages.dev/"
+            "Referer": "https://insider365.pages.dev/"
         }
     },
     {
-        "match": "**India Vs Newzealand - 2nd TEST (Willow  - For Pc & Android)",
-        "streamUrl": "https://ci365.pages.dev/Willow",
+        "match": "**Africa Vs BAN  - 1st ODI (FANCODE - iOs & All Devices)",
+        "streamUrl": "https://insider365.pages.dev/fc",
         "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Referer": "https://ci365.pages.dev/"
+            "Referer": "https://insider365.pages.dev/"
         }
     },
     {
-        "match": "**India Vs Newzealand - 2nd TEST (For iOs Users 👇🏻)",
-        "streamUrl": "https://insider365.pages.dev/All",
+        "match": "**Africa Vs BAN  - 1st ODI (Willow - For Pc & Android)",
+        "streamUrl": "https://insider365.pages.dev/Willow2",
         "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "Referer": "https://insider365.pages.dev/"

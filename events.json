@@ -1,31 +1,31 @@
 [
     {
-        "match": "Live Event (Fancode - All Devices)",
-        "streamUrl": "https://insider365.pages.dev/WBBL",
+        "match": "**ILT20 - 2026 (FANCODE  - iOs & All Users)",
+        "streamUrl": "https://insider365.pages.dev/**M",
         "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "Referer": "https://insider365.pages.dev/"
         }
     },
     {
-        "match": "Live Event (Willow - All Quality)",
-        "streamUrl": "https://insider365.pages.dev/WBBL2",
+        "match": "**ILT20 - 2026 (Willow - All Quality)",
+        "streamUrl": "https://insider365.pages.dev/W5",
         "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "Referer": "https://insider365.pages.dev/"
         }
     },
     {
-        "match": "**Africa Vs BAN  - 1st ODI (FANCODE - iOs & All Devices)",
-        "streamUrl": "https://insider365.pages.dev/fc",
+        "match": "**Australia Vs England - 5th T20i (Willow - All Quality)",
+        "streamUrl": "https://insider365.pages.dev/WAE",
         "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "Referer": "https://insider365.pages.dev/"
         }
     },
     {
-        "match": "**Africa Vs BAN  - 1st ODI (Willow - For Pc & Android)",
-        "streamUrl": "https://insider365.pages.dev/Willow2",
+        "match": "**Australia Vs England - 5th T20i (FANCODE - iOs & All Devices)",
+        "streamUrl": "https://insider365.pages.dev/iOs/",
         "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "Referer": "https://insider365.pages.dev/"

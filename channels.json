@@ -856,6 +856,14 @@
         "streamUrl": "https://live.skystream.in/live/ccnet7082/index.m3u8"
     },
     {
+        "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
+        "id": "cctvkunnamkulam720pnot247",
+        "category": "Entertainment",
+        "language": "Hindi",
+        "logo": "https://i.ibb.co/ndPywxZ/cctv-logo.jpg",
+        "streamUrl": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8"
+    },
+    {
         "name": "CCV (480p)",
         "id": "ccv480p",
         "category": "General",
@@ -948,7 +956,7 @@
         "id": "citychannelhd1080p",
         "category": "Entertainment",
         "language": "Hindi",
-        "logo": "https://play-lh.googleusercontent.com/jVbypmZKBHnQD2xcN_p_6CitA-oxAzm_iU5HePN8mmAppOwH5BJaV5taGNdbsIpUyqM",
+        "logo": "https://play-lh.googleusercontent.com/i1oMnqeHg0lx5Dz-cndC9KWlDiwcY12_fif6YIVRYWZbw2CgpuGzabrWTPeh2aAa61PYXxSvWPtYlbSOLPbYmDs",
         "streamUrl": "https://live.skystream.in/live/citytv2924/index.m3u8"
     },
     {
@@ -3998,6 +4006,14 @@
         "language": "Hindi",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NKRTV.png",
         "streamUrl": "https://stream.ottlive.co.in/nkrtv/index.m3u8"
+    },
+    {
+        "name": "NM Media Channel HD (1080p) [Not 24/7]",
+        "id": "nmmediachannelhd1080pnot247",
+        "category": "Entertainment",
+        "language": "Hindi",
+        "logo": "https://play-lh.googleusercontent.com/bS6HNpsLqv-Irw64TaPYqk3o8AlMiA96GJjD8qUfIzgtoeC23CCLrGW5iReGh1jMlP7djBZhxsJ_2wFLWpHB",
+        "streamUrl": "https://live.skystream.in/live/newmedia2924/index.m3u8"
     },
     {
         "name": "Non Stop Bharat (576p)",

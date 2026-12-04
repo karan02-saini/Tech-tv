@@ -1568,14 +1568,6 @@
         "streamUrl": "https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8"
     },
     {
-        "name": "Doraemon (720p)",
-        "id": "doraemon720p",
-        "category": "Animation;Kids",
-        "language": "Hindi",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/0/01/Doraemon_Merch_EN_Logo.svg",
-        "streamUrl": "https://live20.bozztv.com/giatvplayout7/giatv-209902/tracks-v1a1/mono.ts.m3u8"
-    },
-    {
         "name": "Drishya TV (576p)",
         "id": "drishyatv576p",
         "category": "Entertainment",
@@ -2742,6 +2734,14 @@
         "language": "Hindi",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/newsbeatkarnataka.png",
         "streamUrl": "https://stream.ottlive.co.in/newsbeatkarnataka/index.m3u8"
+    },
+    {
+        "name": "Kasargod Vision (576p) [Not 24/7]",
+        "id": "kasargodvision576pnot247",
+        "category": "Entertainment",
+        "language": "Hindi",
+        "logo": "https://coakerala.com/wp-content/uploads/2014/11/KSD-VISION-district-channel.jpg",
+        "streamUrl": "https://live.skystream.in/live/kasaragodvsn/index.m3u8"
     },
     {
         "name": "Kashish News (576p)",

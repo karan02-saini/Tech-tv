@@ -5304,14 +5304,6 @@
         "streamUrl": "https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8"
     },
     {
-        "name": "Sony Sports Ten 3 Hindi (1080p)",
-        "id": "sonysportsten3hindi1080p",
-        "category": "Sports",
-        "language": "Hindi",
-        "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png?lock=720x540",
-        "streamUrl": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-    },
-    {
         "name": "Sooriyan TV (1080p)",
         "id": "sooriyantv1080p",
         "category": "Entertainment",

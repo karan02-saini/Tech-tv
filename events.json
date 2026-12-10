@@ -1,15 +1,7 @@
 [
     {
-        "match": "**ILT20 - 2026 (FANCODE  - iOs & All Users)",
-        "streamUrl": "https://insider365.pages.dev/**M",
-        "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Referer": "https://insider365.pages.dev/"
-        }
-    },
-    {
-        "match": "**ILT20 - 2026 (Willow - All Quality)",
-        "streamUrl": "https://insider365.pages.dev/W5",
+        "match": "Australia Vs NZ  - 1st Test (FANCODE - iOs & All Devices)",
+        "streamUrl": "https://insider365.pages.dev/fc",
         "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "Referer": "https://insider365.pages.dev/"

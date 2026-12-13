@@ -592,12 +592,12 @@
         "streamUrl": "https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8"
     },
     {
-        "name": "B4U Bhojpuri Plus (1080p)",
-        "id": "b4ubhojpuriplus1080p",
+        "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
+        "id": "b4ubhojpuriplus576pgeoblocked",
         "category": "Movies",
         "language": "Hindi",
         "logo": "https://i.imgur.com/NwOQUDp.png",
-        "streamUrl": "https://cc-t2mudtkmuz4wb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t2mudtkmuz4wb/B4U_Bhojpuri/master.m3u8"
+        "streamUrl": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8"
     },
     {
         "name": "B4U Kadak (576p)",
@@ -613,7 +613,7 @@
         "category": "Movies",
         "language": "Hindi",
         "logo": "https://i.imgur.com/M9kMFJl.png",
-        "streamUrl": "http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass"
+        "streamUrl": "https://cdn.pishow.tv/ott/live/419/master.m3u8"
     },
     {
         "name": "B4U Music (576p)",
@@ -621,7 +621,7 @@
         "category": "Music",
         "language": "Hindi",
         "logo": "https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png?lock=720x540",
-        "streamUrl": "http://66.102.126.10:8000/play/a01e/index.m3u8"
+        "streamUrl": "http://163.61.226.31:9981/stream/channelid/494430938?profile=pass"
     },
     {
         "name": "Balle Balle (1080p)",
@@ -840,12 +840,12 @@
         "streamUrl": "https://samitaorigin.tangotv.in/C10/SAMITAORIGIN/index.m3u8"
     },
     {
-        "name": "Calvary TV (1080p)",
-        "id": "calvarytv1080p",
+        "name": "Calvary TV (576p)",
+        "id": "calvarytv576p",
         "category": "Undefined",
         "language": "Hindi",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Calvary.png",
-        "streamUrl": "https://5dd3981940faa.streamlock.net/calvarytv/calvarytv/playlist.m3u8"
+        "streamUrl": "https://cdn.pishow.tv/ott/live/963/master.m3u8"
     },
     {
         "name": "CC NET (1080p)",
@@ -1384,12 +1384,12 @@
         "streamUrl": "https://fta.ektv.in/live/384/master.m3u8"
     },
     {
-        "name": "DD Punjabi (576p)",
-        "id": "ddpunjabi576p",
+        "name": "DD Punjabi (504p)",
+        "id": "ddpunjabi504p",
         "category": "Culture",
         "language": "Hindi",
         "logo": "https://dtil.tmsimg.com/assets/s142800_ld_h15_aa.png?lock=720x540",
-        "streamUrl": "https://fta.ektv.in/live/177/master.m3u8"
+        "streamUrl": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/da821c24a59d4e57960497aeaca8fb33/index.m3u8"
     },
     {
         "name": "DD Rajasthan (720p)",
@@ -1845,7 +1845,7 @@
         "category": "Lifestyle",
         "language": "Hindi",
         "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Fashion%20TV.png",
-        "streamUrl": "http://163.61.226.31:9981/stream/channelid/943090988?profile=pass"
+        "streamUrl": "https://fta.ektv.in/live/144/144_0.m3u8"
     },
     {
         "name": "Fast1 (576p)",
@@ -2520,14 +2520,6 @@
         "streamUrl": "https://fta.ektv.in/live/700/master.m3u8"
     },
     {
-        "name": "Jalsha Movies (1080p)",
-        "id": "jalshamovies1080p",
-        "category": "Movies",
-        "language": "Hindi",
-        "logo": "https://i.imgur.com/25eWjX2.png",
-        "streamUrl": "https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8"
-    },
-    {
         "name": "Jan TV (576p)",
         "id": "jantv576p",
         "category": "General",
@@ -2694,14 +2686,6 @@
         "language": "Hindi",
         "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Kalaignar%20TV.png",
         "streamUrl": "https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8"
-    },
-    {
-        "name": "Kalika TV (576p)",
-        "id": "kalikatv576p",
-        "category": "Music",
-        "language": "Hindi",
-        "logo": "https://i.imgur.com/XWXFoJA.png",
-        "streamUrl": "http://server.applelive.in/kalikatv/kalikatv.m3u8"
     },
     {
         "name": "Kalinga TV (720p)",
@@ -3784,14 +3768,6 @@
         "streamUrl": "https://newscapital.com/hls/main4/stream.m3u8"
     },
     {
-        "name": "News Capital Market (1080p)",
-        "id": "newscapitalmarket1080p",
-        "category": "Business",
-        "language": "Hindi",
-        "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NewsCapitalMarket.png",
-        "streamUrl": "https://newscapital.com/hls/stream.m3u8?token=Nc360PermanentSecureKey987"
-    },
-    {
         "name": "News Daily 24 (576p)",
         "id": "newsdaily24576p",
         "category": "News",
@@ -3982,14 +3958,6 @@
         "language": "Hindi",
         "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400061DB_20260623T015348SQUARE.png",
         "streamUrl": "https://d3arbp6l7f096k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gv6wgpbb4mgwk/playlist.m3u8?ads.ads_cdn=cf&ads.app_domain=APP_DOMAIN&ads.cdn=cf"
-    },
-    {
-        "name": "Nickelodeon (India)",
-        "id": "nickelodeonindia",
-        "category": "Kids",
-        "language": "Hindi",
-        "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NICK/images/LOGO_HD/image.png",
-        "streamUrl": "http://103.148.210.190:8000/play/a0zu"
     },
     {
         "name": "Nijam TV (1080p)",
@@ -6288,44 +6256,12 @@
         "streamUrl": "https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8"
     },
     {
-        "name": "Win TV (576p)",
-        "id": "wintv576p",
-        "category": "Undefined",
-        "language": "Hindi",
-        "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Win_TV.png",
-        "streamUrl": "https://mumt06.tangotv.in/qYyB8fXVWINTV/index.m3u8"
-    },
-    {
         "name": "World Punjabi TV (1080p)",
         "id": "worldpunjabitv1080p",
         "category": "News",
         "language": "Hindi",
         "logo": "https://papaji.freetvindia.com/media/World_Punjabi_TV.png",
         "streamUrl": "https://live1.ottlive.co.in/worldpunjabitv/worldpunjabitv/index.m3u8"
-    },
-    {
-        "name": "WOW Kidz (720p)",
-        "id": "wowkidz720p",
-        "category": "Animation;Kids",
-        "language": "Hindi",
-        "logo": "https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/mjvezt.png",
-        "streamUrl": "https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
-    },
-    {
-        "name": "WOW Kidz Tamil (720p)",
-        "id": "wowkidztamil720p",
-        "category": "Animation;Kids",
-        "language": "Hindi",
-        "logo": "https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/mjvezt.png",
-        "streamUrl": "https://yuppparoriglin.akamaized.net/181224/smil:wowkidztam.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
-    },
-    {
-        "name": "WOW Kidz Telugu (720p)",
-        "id": "wowkidztelugu720p",
-        "category": "Animation;Kids",
-        "language": "Hindi",
-        "logo": "https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/mjvezt.png",
-        "streamUrl": "https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
     },
     {
         "name": "YRF Music (1080p)",

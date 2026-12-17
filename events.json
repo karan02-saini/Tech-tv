@@ -1,5 +1,21 @@
 [
     {
+        "match": "**Australia Vs NZ  - 2nd TEST (FANCODE - iOs & All Devices)",
+        "streamUrl": "https://insider365.pages.dev/fc",
+        "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "Referer": "https://insider365.pages.dev/"
+        }
+    },
+    {
+        "match": "**Australia Vs NZ  - 2nd TEST (Willow - For Pc & Android)",
+        "streamUrl": "https://insider365.pages.dev/Willow2",
+        "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "Referer": "https://insider365.pages.dev/"
+        }
+    },
+    {
         "match": "Live Event (**Fancode Web →)",
         "streamUrl": "http://fancodee1.pages.dev",
         "headers": {

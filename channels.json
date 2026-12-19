@@ -1544,6 +1544,14 @@
         "streamUrl": "https://d1msejlow1t3l4.cloudfront.net/fta/dishatv/playlist.m3u8"
     },
     {
+        "name": "Disney International HD (1080p)",
+        "id": "disneyinternationalhd1080p",
+        "category": "Kids",
+        "language": "Hindi",
+        "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISNEY_INTERNATIONAL_HD/images/LOGO_HD/image.png",
+        "streamUrl": "http://58.147.140.106:8000/play/a0bi/index.m3u8"
+    },
+    {
         "name": "Divya Bhajan (1080p)",
         "id": "divyabhajan1080p",
         "category": "Religious",

@@ -592,8 +592,8 @@
         "streamUrl": "https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8"
     },
     {
-        "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
-        "id": "b4ubhojpuriplus576pgeoblocked",
+        "name": "B4U Bhojpuri + (576p) [Geo-blocked]",
+        "id": "b4ubhojpuri576pgeoblocked",
         "category": "Movies",
         "language": "Hindi",
         "logo": "https://i.imgur.com/NwOQUDp.png",
@@ -1805,7 +1805,7 @@
         "category": "Music",
         "language": "Hindi",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ETVMusic12.png",
-        "streamUrl": "https://d3q3jhzdhmsx48.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8"
+        "streamUrl": "https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8"
     },
     {
         "name": "ETV News (1080p)",
@@ -2430,6 +2430,14 @@
         "language": "Hindi",
         "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TV/images/LOGO_HD/image.png",
         "streamUrl": "https://vg-indiatv-waves.vgcdn.net/vglive-sk-394591/playlist.m3u8"
+    },
+    {
+        "name": "India TV Aap Ki Adalat (1080p) [Geo-blocked]",
+        "id": "indiatvaapkiadalat1080pgeoblocked",
+        "category": "Documentary;News",
+        "language": "Hindi",
+        "logo": "https://play-lh.googleusercontent.com/2IlBX3IQHna8g4g-56vwGWb14K38spcviIh3i7uJCJ32ydfhcKZdOsacgijPkPeerEA",
+        "streamUrl": "https://amg01550-amg01550c6-samsung-in-4679.playouts.now.amagi.tv/playlist/amg01550-indiatvfast-indiatvakasamsung-samsungin/playlist.m3u8"
     },
     {
         "name": "India TV Speed News (1080p)",

@@ -1536,12 +1536,12 @@
         "streamUrl": "https://cdn.pishow.tv/ott/live/1456/master.m3u8"
     },
     {
-        "name": "Discovery Science (India) (576p)",
-        "id": "discoveryscienceindia576p",
+        "name": "Discovery Science (India) (1080p)",
+        "id": "discoveryscienceindia1080p",
         "category": "Science",
         "language": "Hindi",
         "logo": "https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540",
-        "streamUrl": "http://edge01.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8"
+        "streamUrl": "http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8"
     },
     {
         "name": "Disha TV (396p)",

@@ -1536,6 +1536,22 @@
         "streamUrl": "https://cdn.pishow.tv/ott/live/1456/master.m3u8"
     },
     {
+        "name": "Discovery Channel (India) (576p)",
+        "id": "discoverychannelindia576p",
+        "category": "Entertainment",
+        "language": "Hindi",
+        "logo": "https://dtil.tmsimg.com/assets/GNLZZGG002E9L1W.png?lock=720x540",
+        "streamUrl": "http://45.251.32.131:8096/DISCOVERY_CHANNEL/index.m3u8"
+    },
+    {
+        "name": "Discovery Channel (India) HD (1080p)",
+        "id": "discoverychannelindiahd1080p",
+        "category": "Entertainment",
+        "language": "Hindi",
+        "logo": "https://dtil.tmsimg.com/assets/s159106_ld_h15_aa.png?lock=720x540",
+        "streamUrl": "http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8"
+    },
+    {
         "name": "Discovery Science (India) (1080p)",
         "id": "discoveryscienceindia1080p",
         "category": "Science",

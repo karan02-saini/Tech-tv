@@ -1,22 +1,6 @@
 [
     {
-        "match": "Live Event (FANCODE - iOs & All Devices)",
-        "streamUrl": "https://ci365.pages.dev/FC",
-        "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Referer": "https://ci365.pages.dev/"
-        }
-    },
-    {
-        "match": "Live Event (Willow - For Pc & Android)",
-        "streamUrl": "https://ci365.pages.dev/Willow",
-        "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Referer": "https://ci365.pages.dev/"
-        }
-    },
-    {
-        "match": "South africa Vs ENG  - 2nd TEST (Willow - For Pc & Android)",
+        "match": "**South africa Vs iNdia  - 1st T20i (Willow - All Devices)",
         "streamUrl": "https://insider365.pages.dev/Willow2",
         "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",

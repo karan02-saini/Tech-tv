@@ -6424,6 +6424,14 @@
         "streamUrl": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8"
     },
     {
+        "name": "Zee Bangla Sonar (576p)",
+        "id": "zeebanglasonar576p",
+        "category": "Entertainment",
+        "language": "Hindi",
+        "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00287G7K.png?lock=720x540",
+        "streamUrl": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_bangla_cinema/index.m3u8"
+    },
+    {
         "name": "Zee Bharat (720p)",
         "id": "zeebharat720p",
         "category": "News",
@@ -6438,6 +6446,14 @@
         "language": "Hindi",
         "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00230Y44.png?lock=720x540",
         "streamUrl": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBiharJharkhand.m3u8"
+    },
+    {
+        "name": "Zee Bollywood (576p)",
+        "id": "zeebollywood576p",
+        "category": "Movies",
+        "language": "Hindi",
+        "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0022T6DM.png?lock=720x540",
+        "streamUrl": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_bollywood/index.m3u8"
     },
     {
         "name": "Zee Business (1080p)",
@@ -6462,6 +6478,14 @@
         "language": "Hindi",
         "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png",
         "streamUrl": "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8"
+    },
+    {
+        "name": "Zee Classic (576p)",
+        "id": "zeeclassic576p",
+        "category": "Classic",
+        "language": "Hindi",
+        "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CLASSIC/images/LOGO_HD/LOGO_HD_image.png",
+        "streamUrl": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_classic/index.m3u8"
     },
     {
         "name": "Zee Comedy Nation (1080p)",
@@ -6560,6 +6584,14 @@
         "streamUrl": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8"
     },
     {
+        "name": "Zee Talkies (1080p)",
+        "id": "zeetalkies1080p",
+        "category": "Movies",
+        "language": "Hindi",
+        "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TALKIES/images/LOGO_HD/LOGO_HD_image.png",
+        "streamUrl": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_talkies/index.m3u8"
+    },
+    {
         "name": "Zee Telugu HD (576p)",
         "id": "zeeteluguhd576p",
         "category": "Entertainment",
@@ -6574,6 +6606,14 @@
         "language": "Hindi",
         "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0023178R.png?lock=720x540",
         "streamUrl": "https://d116gfrn8orazi.cloudfront.net/index.m3u8?akes=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjcxOTc5NzJ9.O4qmdMPbHwKrCg6hFXvD70vjSPWKQd0a7NrjmFdeMB8"
+    },
+    {
+        "name": "Zee TV (576p)",
+        "id": "zeetv576p",
+        "category": "Entertainment",
+        "language": "Hindi",
+        "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TV/images/LOGO_HD/LOGO_HD_image.png",
+        "streamUrl": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_tv/index.m3u8"
     },
     {
         "name": "Zee Uttar Pradesh/Uttarakhand (720p)",

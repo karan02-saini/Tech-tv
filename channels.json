@@ -408,6 +408,22 @@
         "streamUrl": "http://janya-digimix.akamaized.net/vglive-sk-394914/india/ngrp:angelindia_all/playlist.m3u8"
     },
     {
+        "name": "Animal Planet (India) (576p)",
+        "id": "animalplanetindia576p",
+        "category": "Documentary",
+        "language": "Hindi",
+        "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ANIMAL_PLANET/images/LOGO_HD/image.png",
+        "streamUrl": "http://45.251.32.131:8096/ANIMAL_PLANET/index.m3u8"
+    },
+    {
+        "name": "Animal Planet (India) HD (1080p)",
+        "id": "animalplanetindiahd1080p",
+        "category": "Documentary",
+        "language": "Hindi",
+        "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ANIMAL_PLANET/images/LOGO_HD/image.png",
+        "streamUrl": "http://45.251.32.131:8096/ANIMAL_PLANET_HD/index.m3u8"
+    },
+    {
         "name": "Animax Asia India (1080p) [Geo-blocked]",
         "id": "animaxasiaindia1080pgeoblocked",
         "category": "Animation",
@@ -1552,6 +1568,30 @@
         "streamUrl": "http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8"
     },
     {
+        "name": "Discovery Kids (576p)",
+        "id": "discoverykids576p",
+        "category": "Kids",
+        "language": "Hindi",
+        "logo": "https://i.imgur.com/0iNQvoL.png",
+        "streamUrl": "http://45.251.32.131:8096/DISCOVERY_KIDS/index.m3u8"
+    },
+    {
+        "name": "Discovery Science (India) (576p)",
+        "id": "discoveryscienceindia576p",
+        "category": "Science",
+        "language": "Hindi",
+        "logo": "https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540",
+        "streamUrl": "http://45.251.32.131:8096/DISCOVERY_SCIENCE/index.m3u8"
+    },
+    {
+        "name": "Discovery Turbo (India) (576p)",
+        "id": "discoveryturboindia576p",
+        "category": "Auto",
+        "language": "Hindi",
+        "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISCOVERY_TURBO/images/LOGO_HD/image.png",
+        "streamUrl": "http://45.251.32.131:8096/DISCOVERY_TURBO/index.m3u8"
+    },
+    {
         "name": "Disha TV (396p)",
         "id": "dishatv396p",
         "category": "Undefined",
@@ -1869,7 +1909,7 @@
         "category": "Lifestyle",
         "language": "Hindi",
         "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Fashion%20TV.png",
-        "streamUrl": "https://fta.ektv.in/live/144/144_0.m3u8"
+        "streamUrl": "https://samitaorigin.tangotv.in/FASHIONTV/SAMITAORIGIN/index.m3u8"
     },
     {
         "name": "Fast1 (576p)",
@@ -2336,8 +2376,8 @@
         "streamUrl": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0bfbd0b9de7f4407949202296560c0fe/index.m3u8"
     },
     {
-        "name": "Imam Hussein TV 4 (1080p)",
-        "id": "imamhusseintv41080p",
+        "name": "Imam Hussein TV4 Urdu (1080p)",
+        "id": "imamhusseintv4urdu1080p",
         "category": "Religious",
         "language": "Hindi",
         "logo": "https://i.imgur.com/0UYcylY.png",
@@ -2510,6 +2550,22 @@
         "language": "Hindi",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Insync.png",
         "streamUrl": "https://d1msejlow1t3l4.cloudfront.net/fta/insync/playlist.m3u8"
+    },
+    {
+        "name": "Investigation Discovery (India) (576p)",
+        "id": "investigationdiscoveryindia576p",
+        "category": "Documentary",
+        "language": "Hindi",
+        "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INVESTIGATION_DISCOVERY/images/LOGO_HD/image.png",
+        "streamUrl": "http://45.251.32.131:8096/INVESTIGATION_DISCOVERY/index.m3u8"
+    },
+    {
+        "name": "Investigation Discovery (India) HD (1080p)",
+        "id": "investigationdiscoveryindiahd1080p",
+        "category": "Documentary",
+        "language": "Hindi",
+        "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INVESTIGATION_DISCOVERY/images/LOGO_HD/image.png",
+        "streamUrl": "http://45.251.32.131:8096/INVESTIGATION_DISCOVERY_HD/index.m3u8"
     },
     {
         "name": "INWILD (1080p)",
